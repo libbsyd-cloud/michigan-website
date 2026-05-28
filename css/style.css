@@ -12,14 +12,14 @@ body {
 }
 
 header {
-  background-color: #1d3557;
+  background-color: #3b7c94;
   color: white;
   padding: 30px;
   text-align: center;
 }
 
 nav {
-  background-color: #457b9d;
+  background-color: #7390a2;
   padding: 15px;
 }
 
@@ -57,7 +57,7 @@ section {
 footer {
   text-align: center;
   padding: 20px;
-  background-color: #1d3557;
+  background-color: #3b7c94;
   color: white;
   margin-top: 20px;
 }
