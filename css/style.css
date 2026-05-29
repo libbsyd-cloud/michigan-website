@@ -4,6 +4,7 @@
   box-sizing: border-box;
 }
 
+/* General page styling */
 body {
   font-family: Arial, sans-serif;
   line-height: 1.6;
@@ -18,6 +19,7 @@ header {
   text-align: center;
 }
 
+/* Navigation */
 nav {
   background-color: #7390a2;
   padding: 15px;
@@ -28,6 +30,7 @@ nav ul {
   display: flex;
   justify-content: center;
   gap: 20px;
+  margin-left: 0;
 }
 
 nav a {
@@ -40,20 +43,43 @@ nav a:hover {
   color: #f1faee;
 }
 
+/* Main content */
 main {
   padding: 30px;
 }
 
-section {
+section,
+article,
+aside {
   background-color: white;
   padding: 20px;
   border-radius: 8px;
-}
-
-section {
   margin-bottom: 20px;
 }
 
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+figure {
+  text-align: center;
+}
+
+figcaption {
+  margin-top: 10px;
+  font-style: italic;
+}
+
+/* Lists */
+ul,
+ol {
+  margin-left: 30px;
+}
+
+/* Footer */
 footer {
   text-align: center;
   padding: 20px;
@@ -62,6 +88,17 @@ footer {
   margin-top: 20px;
 }
 
+footer ul {
+  list-style: none;
+  margin-left: 0;
+  padding: 0;
+}
+
+footer a {
+  color: white;
+}
+
+/* Table */
 table {
   width: 100%;
   border-collapse: collapse;
@@ -85,6 +122,7 @@ th {
   color: white;
 }
 
+/* Contact form */
 form {
   background-color: white;
   padding: 20px;
@@ -96,7 +134,8 @@ label {
   margin-top: 10px;
 }
 
-input {
+input,
+textarea {
   width: 100%;
   padding: 10px;
   margin-top: 5px;
@@ -110,11 +149,14 @@ input[type="submit"] {
   border: none;
 }
 
+/* Required id selector */
 #state-highlight {
   font-weight: bold;
   color: #3b7c94;
+  margin-top: 15px;
 }
 
+/* Required class selector used twice */
 .featured-fact {
   background-color: #e8f3f7;
   padding: 10px;
@@ -122,47 +164,69 @@ input[type="submit"] {
   border-left: 4px solid #3b7c94;
 }
 
+/* Required float property */
 .info-box {
   float: right;
-  width: 200px;
+  width: 220px;
   background-color: #dceef5;
   padding: 15px;
   margin: 0 0 15px 15px;
   border-radius: 8px;
 }
 
+/* Required relative and absolute positioning */
 .position-demo {
-    position: relative;
-    background-color: white;
-    padding: 20px;
-    border-radius: 8px;
-}
-
-.badge {
-    position: absolute;
-    top: 10px;
-    right: 10px;
-    background-color: #3b7c94;
-    color: white;
-    padding: 5px 10px;
-    border-radius: 4px;
-}
-
-ol {
-    margin-left: 30px;
-}
-
-img {
-  max-width: 100%;
-  height: auto;
+  position: relative;
+  background-color: white;
+  padding: 20px;
   border-radius: 8px;
 }
 
-figure {
-  text-align: center;
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #3b7c94;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
 }
 
-figcaption {
-  margin-top: 10px;
-  font-style: italic;
+/* Grand Haven two-column layout */
+.two-column-layout {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.two-column-layout section {
+  flex: 1;
+}
+
+.two-column-layout article {
+  flex: 2;
+}
+
+.two-column-layout aside {
+  background-color: #dceef5;
+  margin-top: 20px;
+  margin-bottom: 0;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .two-column-layout {
+    flex-direction: column;
+  }
+
+  .info-box {
+    float: none;
+    width: 100%;
+    margin: 15px 0;
+  }
 }
