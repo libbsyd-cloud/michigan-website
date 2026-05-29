@@ -109,3 +109,60 @@ input[type="submit"] {
   color: white;
   border: none;
 }
+
+#state-highlight {
+  font-weight: bold;
+  color: #3b7c94;
+}
+
+.featured-fact {
+  background-color: #e8f3f7;
+  padding: 10px;
+  margin-top: 10px;
+  border-left: 4px solid #3b7c94;
+}
+
+.info-box {
+  float: right;
+  width: 200px;
+  background-color: #dceef5;
+  padding: 15px;
+  margin: 0 0 15px 15px;
+  border-radius: 8px;
+}
+
+.position-demo {
+    position: relative;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #3b7c94;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+ol {
+    margin-left: 30px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+figure {
+  text-align: center;
+}
+
+figcaption {
+  margin-top: 10px;
+  font-style: italic;
+}
